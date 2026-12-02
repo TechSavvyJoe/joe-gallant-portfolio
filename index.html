@@ -2,80 +2,78 @@
 <html lang="en" class="scroll-smooth">
 
 <head>
-    <script>
-        if (window.location.hostname.toLowerCase() === "www.joegallant.me") {
-            const destination = new URL(window.location.href);
-            destination.protocol = "https:";
-            destination.hostname = "joegallant.me";
-            destination.port = "";
-            window.location.replace(destination.toString());
-        }
-    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Joe Gallant | Strategic Automotive Consultant</title>
+    <title>Joe Gallant | Automotive Sales & Dealership Leadership</title>
     <meta name="description"
-        content="Joe Gallant - Strategic Automotive Consultant modernizing dealerships through AI integration and operational excellence.">
+        content="Joe Gallant brings 20+ years of automotive sales, F&I, BDC, and dealership leadership experience. Open to new opportunities in Michigan.">
 
     <!-- Open Graph / Facebook / LinkedIn -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://techsavvyjoe.github.io/joe-gallant-portfolio/">
-    <meta property="og:title" content="Joe Gallant | Strategic Automotive Consultant">
+    <meta property="og:url" content="https://joegallant.me/">
+    <meta property="og:title" content="Joe Gallant | Automotive Sales & Dealership Leadership">
     <meta property="og:description"
-        content="Modernizing dealerships through AI integration and operational excellence.">
-    <meta property="og:image" content="https://techsavvyjoe.github.io/joe-gallant-portfolio/joe-gallant.jpg">
+        content="20+ years in automotive sales, F&I, team development, and dealership operations. Explore my experience, results, and résumé.">
+    <meta property="og:image" content="https://joegallant.me/joe-gallant.jpg">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://techsavvyjoe.github.io/joe-gallant-portfolio/">
-    <meta property="twitter:title" content="Joe Gallant | Strategic Automotive Consultant">
+    <meta property="twitter:url" content="https://joegallant.me/">
+    <meta property="twitter:title" content="Joe Gallant | Automotive Sales & Dealership Leadership">
     <meta property="twitter:description"
-        content="Modernizing dealerships through AI integration and operational excellence.">
-    <meta property="twitter:image" content="https://techsavvyjoe.github.io/joe-gallant-portfolio/joe-gallant.jpg">
+        content="20+ years in automotive sales, F&I, team development, and dealership operations. Explore my experience, results, and résumé.">
+    <meta property="twitter:image" content="https://joegallant.me/joe-gallant.jpg">
 
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap"
-        rel="stylesheet">
+    <link rel="preload" href="joe-gallant.jpg" as="image">
+    <link rel="canonical" href="https://joegallant.me/">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <meta name="theme-color" content="#2563eb">
+    <link rel="stylesheet" href="assets/utilities.css">
+    <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="refinements.css">
+    <noscript><style>#mobile-menu-btn,[data-copy-role]{display:none}</style></noscript>
 </head>
 
 <body
     class="bg-gradient-to-br from-slate-50 via-blue-50 to-slate-100 text-gray-800 font-sans antialiased selection:bg-blue-600 selection:text-white">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <!-- Navigation -->
-    <nav id="navbar" class="fixed w-full z-50 glass-nav">
+    <nav aria-label="Main navigation" id="navbar" class="fixed w-full z-50 glass-nav">
         <div class="max-w-7xl mx-auto px-6 lg:px-8">
             <div class="flex justify-between h-20 items-center">
                 <div class="flex items-center">
-                    <a href="#"
+                    <a href="#main-content" aria-label="Joe Gallant — home"
                         class="text-4xl md:text-5xl font-serif font-black text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 transition-all duration-300">Joe
                         Gallant</a>
                 </div>
-                <div class="hidden md:flex items-center space-x-8">
-                    <a href="#philosophy"
-                        class="nav-link text-gray-600 hover:text-blue-600 transition-colors font-medium">Philosophy</a>
+                <div class="desktop-navigation hidden md:flex items-center space-x-8">
+                    <a href="#skills" class="nav-link text-gray-600 hover:text-blue-600 transition-colors font-medium">Strengths</a>
                     <a href="#experience"
                         class="nav-link text-gray-600 hover:text-blue-600 transition-colors font-medium">Experience</a>
-                    <a href="#skills" class="nav-link text-gray-600 hover:text-blue-600 transition-colors font-medium">Skills</a>
-                    <div class="flex items-center space-x-4 ml-4 border-l pl-6 border-gray-200">
-                        <a href="tel:+16163501299"
+                    <a href="#philosophy"
+                        class="nav-link text-gray-600 hover:text-blue-600 transition-colors font-medium">Approach</a>
+                    <a href="#work" class="nav-link text-gray-600 hover:text-blue-600 transition-colors font-medium">Work</a>
+                    <a href="resume.html" class="nav-link text-gray-600 hover:text-blue-600 transition-colors font-medium">Résumé</a>
+                    <div class="header-contact flex items-center space-x-4 ml-4 border-l pl-6 border-gray-200">
+                        <a href="tel:+16163501299" aria-label="Call Joe Gallant"
                             class="flex items-center gap-2 text-gray-600 hover:text-blue-600 transition-colors font-medium">
                             <i class="fas fa-phone-alt"></i>
                             <span class="hidden lg:inline">Call</span>
                         </a>
-                        <a href="sms:+16163501299"
+                        <a href="sms:+16163501299" aria-label="Text Joe Gallant"
                             class="flex items-center gap-2 text-gray-600 hover:text-blue-600 transition-colors font-medium">
                             <i class="fas fa-comment-alt"></i>
                             <span class="hidden lg:inline">Text</span>
                         </a>
                     </div>
-                    <a href="#contact" class="btn-primary text-sm px-6 py-2.5">Contact Me</a>
+                    <a href="#contact" class="btn-primary text-sm px-6 py-2.5">Let’s Talk</a>
 
                 </div>
 
                 <!-- Mobile Menu Button -->
-                <div class="md:hidden flex items-center gap-2">
+                <div class="header-mobile md:hidden flex items-center gap-2">
                     <a href="tel:+16163501299" class="mobile-action-btn text-gray-600 hover:text-blue-600" aria-label="Call Joe Gallant" title="Call">
                         <i class="fas fa-phone-alt text-lg"></i>
                     </a>
@@ -83,7 +81,7 @@
                         <i class="fas fa-comment-alt text-lg"></i>
                     </a>
 
-                    <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="mobile-action-btn text-gray-600 hover:text-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 rounded-lg" aria-label="Toggle navigation menu" title="Menu" aria-expanded="false">
+                    <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="mobile-action-btn text-gray-600 hover:text-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 rounded-lg" aria-label="Toggle navigation menu" title="Menu" aria-expanded="false" aria-controls="mobile-menu">
                         <div class="hamburger-icon">
                             <span></span>
                             <span></span>
@@ -95,16 +93,19 @@
         </div>
         <!-- Mobile Menu Dropdown -->
         <div id="mobile-menu" class="mobile-menu-closed md:hidden absolute top-full left-0 right-0 bg-white/95 backdrop-blur-xl border-t shadow-2xl">
-            <a href="#philosophy" class="mobile-nav-link block px-6 py-4 hover:bg-blue-50 text-gray-700">Philosophy</a>
+            <a href="#skills" class="mobile-nav-link block px-6 py-4 hover:bg-blue-50 text-gray-700">Strengths</a>
             <a href="#experience" class="mobile-nav-link block px-6 py-4 hover:bg-blue-50 text-gray-700">Experience</a>
-            <a href="#skills" class="mobile-nav-link block px-6 py-4 hover:bg-blue-50 text-gray-700">Skills</a>
+            <a href="#philosophy" class="mobile-nav-link block px-6 py-4 hover:bg-blue-50 text-gray-700">Approach</a>
+            <a href="#work" class="mobile-nav-link block px-6 py-4 hover:bg-blue-50 text-gray-700">Practical Work</a>
+            <a href="resume.html" class="mobile-nav-link block px-6 py-4 hover:bg-blue-50 text-gray-700">Résumé</a>
             <a href="#contact" class="mobile-nav-link block px-6 py-4 text-blue-600 font-bold bg-blue-50">Contact</a>
         </div>
     </nav>
 
+    <main id="main-content" tabindex="-1">
     <!-- Hero Section -->
-    <section class="relative pt-32 pb-40 lg:pt-48 lg:pb-32 overflow-hidden">
-        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5">
+    <section class="portfolio-hero relative pt-32 pb-40 lg:pt-48 lg:pb-32 overflow-hidden" aria-labelledby="hero-title">
+        <div class="absolute inset-0 hero-texture opacity-5">
         </div>
         <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
             <div class="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
@@ -114,78 +115,45 @@
                         <div class="availability-dashboard glass-panel">
                             <div class="dashboard-header">
                                 <span class="pulse-indicator"></span>
-                                <span class="dashboard-title">Current Availability</span>
+                                <span class="dashboard-title">Open to New Opportunities</span>
                             </div>
                             <div class="status-grid">
                                 <div class="status-item">
                                     <span class="status-dot available"></span>
-                                    <span class="status-label">Full-Time Management at Dealerships</span>
-                                </div>
-                                <div class="status-item">
-                                    <span class="status-dot available"></span>
-                                    <span class="status-label">Consulting</span>
-                                </div>
-                                <div class="status-item">
-                                    <span class="status-dot limited"></span>
-                                    <span class="status-label">Speaking</span>
+                                    <span class="status-label">Automotive Sales &amp; Dealership Leadership</span>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    <h1 class="text-5xl lg:text-7xl font-serif font-black leading-tight animate-slide-up">
-                        Modernizing <br>
+                    <h1 id="hero-title" class="text-5xl lg:text-7xl font-serif font-black leading-tight animate-slide-up">
+                        Sales. F&amp;I. <br>
                         <span
-                            class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">Automotive
-                            Retail</span>
+                            class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">Leadership</span>
                     </h1>
-                    <p class="text-xl text-gray-600 max-w-lg leading-relaxed animate-slide-up delay-100">
-                        Bridging the gap between traditional dealership operations and the AI-driven future.
+                    <p class="hero-introduction text-xl text-gray-600 max-w-lg leading-relaxed animate-slide-up delay-100">
+                        <strong>20+ years in automotive sales and leadership.</strong> I’ve sold 30+ vehicles a month, doubled F&amp;I profits, and built a BDC serving four stores. I bring that experience to the sales floor, the desk, and the people I coach.
                     </p>
 
-                    <!-- Target Roles Statement -->
-                    <div
-                        class="animate-slide-up delay-150 mb-6 p-4 bg-blue-50 border border-blue-100 rounded-xl inline-block">
-                        <p class="text-blue-800 font-medium text-sm md:text-base">
-                            <i class="fas fa-briefcase mr-2"></i>
-                            Actively seeking <span class="font-bold">General Manager / GSM / Sales Manager</span> roles
-                            or <span class="font-bold">Strategic Consulting</span> partnerships.
-                        </p>
-                    </div>
+                    <p class="hero-opportunity"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> St. Clair Shores, Michigan <span>Open to sales &amp; leadership roles</span></p>
 
                     <div class="flex flex-wrap gap-4 animate-slide-up delay-200 items-center">
                         <!-- Resume Button -->
-                        <a href="Joe_Gallant_Resume.pdf" download class="btn-secondary flex items-center gap-2">
+                        <a href="Joe_Gallant_Resume_2026.pdf" download class="btn-secondary flex items-center gap-2">
                             <i class="fas fa-download"></i>
-                            Download Resume
+                            Download Résumé
                         </a>
 
-                        <!-- Google Calendar Button -->
-                        <div id="calendar-btn-container">
-                            <link href="https://calendar.google.com/calendar/scheduling-button-script.css"
-                                rel="stylesheet">
-                            <script src="https://calendar.google.com/calendar/scheduling-button-script.js"
-                                async></script>
-                            <script>
-                                (function () {
-                                    var target = document.currentScript;
-                                    window.addEventListener('load', function () {
-                                        calendar.schedulingButton.load({
-                                            url: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ1_fbvhCEUwEkVHbbQEbz6OZ5s1xDJrZQpj7fZiK2L6LiLEGlw5AjE7V1Z5CrFKnrsnYZpjODLs?gv=true',
-                                            color: '#039BE5',
-                                            label: 'Book Interview',
-                                            target,
-                                        });
-                                    });
-                                })();
-                            </script>
-                        </div>
+                        <a href="mailto:joegallant@icloud.com?subject=Automotive%20career%20opportunity" class="btn-primary flex items-center gap-2">
+                            <i class="fas fa-comments" aria-hidden="true"></i> Let’s Talk
+                        </a>
+                        <a href="resume.html" class="resume-text-link">View résumé online <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
                     </div>
 
                     <!-- Mobile Hero Image -->
                     <div class="mt-12 lg:hidden flex justify-center animate-slide-up delay-300">
                         <div class="relative">
                             <div class="absolute inset-0 bg-blue-600 rounded-2xl transform rotate-3 opacity-20"></div>
-                            <img src="joe-gallant.jpg" alt="Joe Gallant"
+                            <img src="joe-gallant.jpg" alt="Joe Gallant" width="1024" height="1024"
                                 class="relative rounded-2xl shadow-2xl max-w-[280px] border-4 border-white">
                         </div>
                     </div>
@@ -196,20 +164,20 @@
                     <div class="hero-3d-container">
                         <div class="hero-card-glass">
                             <div class="card-content">
-                                <i class="fas fa-brain text-4xl text-blue-600 mb-4"></i>
-                                <h3>AI Strategy</h3>
-                                <p>Data-driven decisions</p>
+                                <i class="fas fa-handshake text-4xl text-blue-600 mb-4"></i>
+                                <h3>Customer Trust</h3>
+                                <p>Earned through follow-through</p>
                             </div>
                         </div>
                         <div class="hero-card-glass card-2">
                             <div class="card-content">
                                 <i class="fas fa-chart-line text-4xl text-indigo-600 mb-4"></i>
-                                <h3>Growth</h3>
-                                <p> measurable results</p>
+                                <h3>Team Development</h3>
+                                <p>Experience shared on the floor</p>
                             </div>
                         </div>
                         <div class="hero-main-image">
-                            <img src="joe-gallant.jpg" alt="Joe Gallant" class="rounded-2xl shadow-2xl">
+                            <img src="joe-gallant.jpg" alt="Joe Gallant" width="1024" height="1024" class="rounded-2xl shadow-2xl">
                         </div>
                     </div>
                     <div class="profile-badge">
@@ -223,404 +191,202 @@
             </div>
         </div>
 
-        <div class="scroll-indicator">
-            <i class="fas fa-chevron-down"></i>
-        </div>
+        <a href="#experience" class="scroll-indicator" aria-label="Explore my career experience">
+            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+        </a>
     </section>
 
-        <!-- Philosophy Section -->
-        <section id="philosophy"
-            class="relative py-24 bg-gradient-to-br from-gray-900 via-blue-900 to-gray-900 text-white overflow-hidden">
-            <div class="pattern-dots"></div>
-            <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
-                <div class="grid md:grid-cols-2 gap-16 items-center">
-                    <div class="reveal">
-                        <div class="section-label">
-                            <span class="label-line"></span>
-                            <span>PHILOSOPHY</span>
-                        </div>
-                        <h2 class="text-5xl md:text-6xl font-serif font-black mb-8">More Than Just a Resume</h2>
-                        <p class="text-gray-300 text-lg leading-relaxed mb-8">
-                            I don't just manage dealerships; I modernize them. My approach combines integrity with
-                            adaptability.
-                            Efficient processes create happier employees, and happier employees create loyal customers.
-                        </p>
-                        <blockquote class="quote-card">
-                            "I approach every challenge with a 'how can we solve this better' mindset."
-                        </blockquote>
-                    </div>
-                    <div class="grid grid-cols-2 gap-6 reveal delay-200">
-                        <div class="value-card">
-                            <i class="fas fa-brain value-icon"></i>
-                            <h3>Analytical</h3>
-                            <p>Data-driven decisions</p>
-                        </div>
-                        <div class="value-card">
-                            <i class="fas fa-rocket value-icon"></i>
-                            <h3>Solution-Oriented</h3>
-                            <p>Bottlenecks to breakthroughs</p>
-                        </div>
-                        <div class="value-card">
-                            <i class="fas fa-handshake value-icon"></i>
-                            <h3>Integrity</h3>
-                            <p>Trust that lasts</p>
-                        </div>
-                        <div class="value-card">
-                            <i class="fas fa-lightbulb value-icon"></i>
-                            <h3>Creative</h3>
-                            <p>Innovating processes</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Process Section -->
-        <section id="process" class="py-24 relative overflow-hidden">
-            <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
-                <div class="text-center mb-20 reveal">
-                    <span class="section-badge">METHODOLOGY</span>
-                    <h2 class="section-title">The Gallant Approach</h2>
-                    <p class="section-subtitle">From analysis to execution, a proven path to growth.</p>
-                </div>
-
-                <div class="process-container reveal delay-100">
-                    <div class="process-line"></div>
-
-                    <!-- Step 1 -->
-                    <div class="process-step">
-                        <div class="step-icon">
-                            <i class="fas fa-search"></i>
-                        </div>
-                        <div class="step-content">
-                            <h3>Audit & Analyze</h3>
-                            <p>Deep dive into current operations, identifying bottlenecks and missed opportunities.</p>
-                        </div>
-                    </div>
-
-                    <!-- Step 2 -->
-                    <div class="process-step">
-                        <div class="step-icon">
-                            <i class="fas fa-chess-board"></i>
-                        </div>
-                        <div class="step-content">
-                            <h3>Strategy Design</h3>
-                            <p>Crafting a tailored roadmap that aligns AI tools with human talent.</p>
-                        </div>
-                    </div>
-
-                    <!-- Step 3 -->
-                    <div class="process-step">
-                        <div class="step-icon">
-                            <i class="fas fa-robot"></i>
-                        </div>
-                        <div class="step-content">
-                            <h3>AI Integration</h3>
-                            <p>Deploying smart agents and automation to handle repetitive tasks.</p>
-                        </div>
-                    </div>
-
-                    <!-- Step 4 -->
-                    <div class="process-step">
-                        <div class="step-icon">
-                            <i class="fas fa-users-cog"></i>
-                        </div>
-                        <div class="step-content">
-                            <h3>Team Training</h3>
-                            <p>Empowering staff to leverage new tech for higher closing rates.</p>
-                        </div>
-                    </div>
-
-                    <!-- Step 5 -->
-                    <div class="process-step">
-                        <div class="step-icon">
-                            <i class="fas fa-chart-line"></i>
-                        </div>
-                        <div class="step-content">
-                            <h3>Revenue Growth</h3>
-                            <p>Monitoring results and optimizing for sustained profitability.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
         <!-- Impact Stats Section -->
-        <section id="impact" class="py-20 bg-slate-900 text-white relative overflow-hidden">
-            <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10">
-            </div>
-            <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
-                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-                    <div class="stat-item reveal">
-                        <div class="text-4xl md:text-5xl font-bold text-blue-500 mb-2">
-                            <span class="counter" data-target="15">0</span>+
-                        </div>
-                        <p class="text-gray-400 font-medium">Years Experience</p>
-                    </div>
-                    <div class="stat-item reveal delay-100">
-                        <div class="text-4xl md:text-5xl font-bold text-indigo-500 mb-2">
-                            $<span class="counter" data-target="100">0</span>M+
-                        </div>
-                        <p class="text-gray-400 font-medium">Revenue Generated</p>
-                    </div>
-                    <div class="stat-item reveal delay-200">
-                        <div class="text-4xl md:text-5xl font-bold text-blue-500 mb-2">
-                            <span class="counter" data-target="3000">0</span>+
-                        </div>
-                        <p class="text-gray-400 font-medium">Monthly Leads</p>
-                    </div>
-                    <div class="stat-item reveal delay-300">
-                        <div class="text-4xl md:text-5xl font-bold text-indigo-500 mb-2">
-                            <span class="counter" data-target="100">0</span>%
-                        </div>
-                        <p class="text-gray-400 font-medium">Profit Increases</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Tech Stack Marquee -->
-        <section id="tech-stack" class="py-12 bg-slate-900 border-t border-slate-800 overflow-hidden">
-            <div class="max-w-7xl mx-auto px-6 lg:px-8 mb-8 text-center">
-                <p class="text-sm font-semibold text-blue-500 tracking-wider uppercase">Technologies & Tools</p>
-            </div>
-
-            <div class="marquee-container">
-                <div class="marquee-content">
-                    <!-- Automotive Tools -->
-                    <div class="tech-pill">CDK Global</div>
-                    <div class="tech-pill">Reynolds & Reynolds</div>
-                    <div class="tech-pill">DealerSocket</div>
-                    <div class="tech-pill">vAuto</div>
-                    <div class="tech-pill">VinSolutions</div>
-                    <div class="tech-pill">Elead</div>
-                    <div class="tech-pill">Dealertrack</div>
-
-                    <!-- AI & Tech -->
-                    <div class="tech-pill highlight">OpenAI API</div>
-                    <div class="tech-pill highlight">Anthropic Claude</div>
-                    <div class="tech-pill highlight">Python</div>
-                    <div class="tech-pill highlight">Cursor AI</div>
-                    <div class="tech-pill highlight">Midjourney</div>
-                    <div class="tech-pill highlight">Zapier</div>
-
-                    <!-- Duplicate for smooth loop -->
-                    <div class="tech-pill">CDK Global</div>
-                    <div class="tech-pill">Reynolds & Reynolds</div>
-                    <div class="tech-pill">DealerSocket</div>
-                    <div class="tech-pill">vAuto</div>
-                    <div class="tech-pill">VinSolutions</div>
-                    <div class="tech-pill">Elead</div>
-                    <div class="tech-pill">Dealertrack</div>
-                    <div class="tech-pill highlight">OpenAI API</div>
-                    <div class="tech-pill highlight">Anthropic Claude</div>
-                    <div class="tech-pill highlight">Python</div>
-                    <div class="tech-pill highlight">Cursor AI</div>
-                    <div class="tech-pill highlight">Midjourney</div>
-                    <div class="tech-pill highlight">Zapier</div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills Section -->
-        <section id="skills" class="py-24">
-            <div class="max-w-6xl mx-auto px-6 lg:px-8">
-                <div class="text-center mb-16 reveal">
-                    <span class="section-badge">CAPABILITIES</span>
-                    <h2 class="section-title">My Expertise</h2>
-                    <p class="section-subtitle">Click categories to explore my skillset</p>
-                </div>
-
-                <div class="skill-tabs-container reveal delay-100">
-                    <div class="skill-tabs">
-                        <button onclick="openTab(event, 'Strategy')" class="skill-tab active-tab">
-                            <i class="fas fa-chess-knight"></i>Strategy & Ops
-                        </button>
-                        <button onclick="openTab(event, 'Tech')" class="skill-tab">
-                            <i class="fas fa-microchip"></i>Tech & AI
-                        </button>
-                        <button onclick="openTab(event, 'Finance')" class="skill-tab">
-                            <i class="fas fa-chart-pie"></i>Finance & Sales
-                        </button>
-                        <button onclick="openTab(event, 'Leadership')" class="skill-tab">
-                            <i class="fas fa-users"></i>Leadership
-                        </button>
-                    </div>
-
-                    <div class="skill-content">
-                        <div id="Strategy" class="tab-pane active">
-                            <div class="grid md:grid-cols-2 gap-8 items-center">
-                                <div>
-                                    <h3 class="tab-title">Operational Excellence</h3>
-                                    <p class="tab-description">Deep experience restructuring broken processes to
-                                        maximize
-                                        efficiency. Big picture thinking with crucial detail management.</p>
-                                </div>
-                                <div class="skill-pills">
-                                    <span class="skill-pill blue">Process Optimization</span>
-                                    <span class="skill-pill blue">Inventory Management</span>
-                                    <span class="skill-pill blue">Forecasting Models</span>
-                                    <span class="skill-pill blue">Territory Management</span>
-                                    <span class="skill-pill blue">Vendor Relations</span>
-                                    <span class="skill-pill blue">Reconditioning Logistics</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div id="Tech" class="tab-pane">
-                            <div class="grid md:grid-cols-2 gap-8 items-center">
-                                <div>
-                                    <h3 class="tab-title">Technology & Innovation</h3>
-                                    <p class="tab-description">Bridging legacy automotive systems and modern digital
-                                        tools.
-                                        Expert in deploying AI to automate mundane tasks.</p>
-                                </div>
-                                <div class="skill-pills">
-                                    <span class="skill-pill purple">AI Integration</span>
-                                    <span class="skill-pill purple">CRM Architecture</span>
-                                    <span class="skill-pill purple">SaaS Implementation</span>
-                                    <span class="skill-pill purple">SEO / SEM</span>
-                                    <span class="skill-pill purple">Digital Marketing</span>
-                                    <span class="skill-pill purple">Workflow Automation</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div id="Finance" class="tab-pane">
-                            <div class="grid md:grid-cols-2 gap-8 items-center">
-                                <div>
-                                    <h3 class="tab-title">Finance & Revenue</h3>
-                                    <p class="tab-description">Proven track record increasing PVR and net profit through
-                                        strict compliance, menu selling, and smart deal structuring.</p>
-                                </div>
-                                <div class="skill-pills">
-                                    <span class="skill-pill green">Subprime Lending</span>
-                                    <span class="skill-pill green">F&I Compliance</span>
-                                    <span class="skill-pill green">Reinsurance Structures</span>
-                                    <span class="skill-pill green">P&L Analysis</span>
-                                    <span class="skill-pill green">Deal Desking</span>
-                                    <span class="skill-pill green">Revenue Optimization</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div id="Leadership" class="tab-pane">
-                            <div class="grid md:grid-cols-2 gap-8 items-center">
-                                <div>
-                                    <h3 class="tab-title">Leadership & People</h3>
-                                    <p class="tab-description">Building high-performance cultures through mentorship,
-                                        accountability, and clear communication. Leading from the front.</p>
-                                </div>
-                                <div class="skill-pills">
-                                    <span class="skill-pill orange">Team Building</span>
-                                    <span class="skill-pill orange">Sales Coaching</span>
-                                    <span class="skill-pill orange">Change Management</span>
-                                    <span class="skill-pill orange">Hiring & Recruitment</span>
-                                    <span class="skill-pill orange">Performance Monitoring</span>
-                                    <span class="skill-pill orange">Conflict Resolution</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+        <section id="impact" class="py-20 bg-slate-900 text-white relative overflow-hidden" aria-labelledby="impact-title">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="impact-heading"><h2 id="impact-title">A track record across the dealership</h2><span>Selected results from previous roles</span></div>
+                <div class="impact-grid">
+                    <button type="button" class="stat-item result-card" onclick="openModal('modal-serra')" aria-haspopup="dialog" aria-controls="modal-serra"><span class="result-number">30+</span><span class="result-label">Vehicles sold per month</span><span class="stat-context">Internet sales · Serra Honda</span><span class="result-link">View experience <i class="fas fa-arrow-right" aria-hidden="true"></i></span></button>
+                    <button type="button" class="stat-item result-card" onclick="openModal('modal-serra')" aria-haspopup="dialog" aria-controls="modal-serra"><span class="result-number">2×</span><span class="result-label">F&amp;I profits</span><span class="stat-context">Process improvements · Serra Honda</span><span class="result-link">View experience <i class="fas fa-arrow-right" aria-hidden="true"></i></span></button>
+                    <button type="button" class="stat-item result-card" onclick="openModal('modal-elder')" aria-haspopup="dialog" aria-controls="modal-elder"><span class="result-number">4 stores</span><span class="result-label">One centralized BDC</span><span class="stat-context">5 brands · 3,000+ monthly leads · Elder</span><span class="result-link">View experience <i class="fas fa-arrow-right" aria-hidden="true"></i></span></button>
+                    <button type="button" class="stat-item result-card" onclick="openModal('modal-mopar')" aria-haspopup="dialog" aria-controls="modal-mopar"><span class="result-number">+20%</span><span class="result-label">Aftermarket sales growth</span><span class="stat-context">Michigan territory · Mopar</span><span class="result-link">View experience <i class="fas fa-arrow-right" aria-hidden="true"></i></span></button>
                 </div>
             </div>
         </section>
 
         <!-- Experience Timeline -->
+        <section id="skills" class="py-24" aria-labelledby="strengths-title">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="strengths-heading"><span class="section-badge">WHAT I BRING</span><h2 id="strengths-title" class="section-title">Experience your team<br>can put to work.</h2><p class="section-subtitle">The experience to sell vehicles, structure deals, develop people, and keep dealership operations moving.</p></div>
+                <div class="strengths-panel">
+                    <article class="strength-item">
+                        <div class="strength-icon"><i class="fas fa-handshake" aria-hidden="true"></i></div>
+                        <h3>Customer-focused sales</h3>
+                        <p>I consistently sold 30+ vehicles monthly at Serra Honda before moving into F&amp;I and sales management.</p>
+                        <ul class="strength-details"><li>New, used, and internet sales; vehicle research and clear product explanations.</li><li>CRM follow-up and customer support before and after delivery.</li></ul>
+                        <button type="button" class="skill-evidence" onclick="openModal('modal-serra')" aria-haspopup="dialog" aria-controls="modal-serra"><span>Sales progression at Serra Honda</span><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                    </article>
+                    <article class="strength-item">
+                        <div class="strength-icon"><i class="fas fa-calculator" aria-hidden="true"></i></div>
+                        <h3>F&amp;I and deal structure</h3>
+                        <p>I doubled F&amp;I profits at Serra Honda through process improvements and later developed finance teams across Michigan.</p>
+                        <ul class="strength-details"><li>Prime and subprime deal structure; service contracts, GAP, and ancillary products.</li><li>Contracting, titling, lender callbacks, and funding.</li></ul>
+                        <button type="button" class="skill-evidence" onclick="openModal('modal-mission')" aria-haspopup="dialog" aria-controls="modal-mission"><span>Sales desk &amp; F&amp;I at Mission Ford</span><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                    </article>
+                    <article class="strength-item">
+                        <div class="strength-icon"><i class="fas fa-users" aria-hidden="true"></i></div>
+                        <h3>Hands-on team leadership</h3>
+                        <p>I’ve hired and coached sales teams, developed finance managers, and built a centralized BDC serving four locations and five brands.</p>
+                        <ul class="strength-details"><li>Hiring, training, turnovers, and daily sales-floor coaching.</li><li>Performance data, lead management, and sales and F&amp;I process development.</li></ul>
+                        <button type="button" class="skill-evidence" onclick="openModal('modal-elder')" aria-haspopup="dialog" aria-controls="modal-elder"><span>Multi-store leadership at Elder</span><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                    </article>
+                    <article class="strength-item">
+                        <div class="strength-icon"><i class="fas fa-gears" aria-hidden="true"></i></div>
+                        <h3>Used-vehicle operations</h3>
+                        <p>At Mission Ford and North Brothers, I managed the work from vehicle appraisal through reconditioning and retail presentation.</p>
+                        <ul class="strength-details"><li>Auctions, trade-ins, appraisals, and reconditioning.</li><li>Pricing, merchandising, photography, and digital listings.</li></ul>
+                        <button type="button" class="skill-evidence" onclick="openModal('modal-north')" aria-haspopup="dialog" aria-controls="modal-north"><span>Used-car management at North Brothers</span><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                    </article>
+                </div>
+                <div class="career-credentials">
+                    <div id="tech-stack" class="systems-line"><h3>Dealership systems</h3><p>CDK Global <span>·</span> Reynolds &amp; Reynolds <span>·</span> DealerSocket <span>·</span> VinSolutions <span>·</span> Elead <span>·</span> Dealertrack <span>·</span> vAuto</p></div>
+                    <div class="systems-line"><h3>Professional training</h3><p>Resource Automotive — Finance &amp; Insurance <span>·</span> Proactive Dealer Solutions — BDC Management</p></div>
+                </div>
+            </div>
+        </section>
+
         <section id="experience" class="py-24 bg-white relative">
-            <div class="max-w-6xl mx-auto px-6 lg:px-8">
-                <div class="text-center mb-16 reveal">
-                    <span class="section-badge">CAREER HISTORY</span>
-                    <h2 class="section-title">Career Timeline</h2>
-                    <p class="section-subtitle">From high-volume retail management to strategic consulting</p>
+            <div class="max-w-7xl mx-auto px-6 lg:px-8 career-layout">
+                <div class="career-intro">
+                    <span class="section-badge">CAREER EXPERIENCE</span>
+                    <h2 class="section-title">From sales <br>to leadership.</h2>
+                    <p>My career grew from internet sales into F&amp;I and sales management, then into multi-store BDC leadership and regional dealer development.</p>
+                    <p>I bring a working knowledge of the whole deal—from the first customer conversation to the sales desk, inventory, and funding.</p>
+                    <div class="career-resume"><a href="resume.html">View full résumé <i class="fas fa-arrow-right" aria-hidden="true"></i></a><a href="Joe_Gallant_Resume_2026.pdf" download><i class="fas fa-download" aria-hidden="true"></i> Download PDF</a><a href="Joe_Gallant_Resume_2026.docx" download><i class="far fa-file-word" aria-hidden="true"></i> Editable Word résumé</a></div>
                 </div>
 
-                <div class="timeline">
-                    <div class="timeline-item reveal" onclick="openModal('modal-mission')">
-                        <div class="timeline-dot current"></div>
+                <div class="career-browser">
+                    <div class="career-browser-tools" hidden>
+                        <h3 id="career-filter-label">Explore by focus</h3>
+                        <div class="career-filters" role="group" aria-labelledby="career-filter-label">
+                            <button type="button" data-career-filter="all" aria-pressed="true" aria-controls="career-timeline">All experience</button>
+                            <button type="button" data-career-filter="sales" aria-pressed="false" aria-controls="career-timeline">Sales</button>
+                            <button type="button" data-career-filter="finance" aria-pressed="false" aria-controls="career-timeline">F&amp;I</button>
+                            <button type="button" data-career-filter="leadership" aria-pressed="false" aria-controls="career-timeline">Leadership</button>
+                        </div>
+                        <p id="career-filter-status" class="career-filter-status" role="status" aria-live="polite" aria-atomic="true">Showing all 7 roles · Most recent first</p>
+                    </div>
+                <div class="timeline" id="career-timeline">
+                    <button type="button" id="career-maxey" data-career-focus="sales" class="timeline-item reveal" onclick="openModal('modal-maxey')" aria-haspopup="dialog" aria-controls="modal-maxey">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-header"><h3>Bob Maxey Ford of Howell</h3><span class="timeline-date">Apr – Oct 2026</span></div>
+                            <p class="timeline-role">New &amp; Used Vehicle Sales</p>
+                            <span class="timeline-summary"><span><strong>Customer relationships.</strong> Vehicle research, product guidance, and follow-through before and after delivery.</span><span><strong>Practical follow-up.</strong> Built a hub for Ford manuals, vehicle information, and ownership resources.</span></span>
+                            <span class="timeline-cta">Responsibilities &amp; results <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                        </div>
+                    </button>
+                    <button type="button" id="career-mission" data-career-focus="sales finance leadership" class="timeline-item reveal" onclick="openModal('modal-mission')" aria-haspopup="dialog" aria-controls="modal-mission">
+                        <div class="timeline-dot"></div>
                         <div class="timeline-card">
                             <div class="timeline-header">
                                 <h3>Mission Ford of Dearborn</h3>
-                                <span class="badge-current">Current</span>
+                                <span class="timeline-date">Dec 2024 – Jan 2026</span>
                             </div>
-                            <p class="timeline-role">Assistant Used Car / F&I Manager</p>
-                            <p class="timeline-desc">Strategic oversight of desk deals, F&I optimization, and inventory
-                                logistics.</p>
-                            <span class="timeline-cta">View Details <i class="fas fa-arrow-right"></i></span>
+                            <p class="timeline-role">Assistant Used Car Selling Manager / F&amp;I Manager</p>
+                            <span class="timeline-summary"><span><strong>Sales desk and F&amp;I.</strong> Closed deals, coached staff, structured financing, and managed lender funding.</span><span><strong>Used-vehicle operations.</strong> Acquisition, appraisals, reconditioning, pricing, and merchandising.</span></span>
+                            <span class="timeline-cta">Responsibilities &amp; results <i class="fas fa-arrow-right"></i></span>
                         </div>
-                    </div>
+                    </button>
 
-                    <div class="timeline-item reveal" onclick="openModal('modal-tech')">
+                    <button type="button" id="career-tech" data-career-focus="leadership" class="timeline-item reveal" onclick="openModal('modal-tech')" aria-haspopup="dialog" aria-controls="modal-tech">
                         <div class="timeline-dot"></div>
                         <div class="timeline-card">
                             <div class="timeline-header">
                                 <h3>Tech-Savvy Auto</h3>
-                                <span class="timeline-date">2023 - 2024</span>
+                                <span class="timeline-date">Mar 2023 – Dec 2024</span>
                             </div>
-                            <p class="timeline-role">Owner & Principal Consultant</p>
-                            <p class="timeline-desc">Modernizing dealerships via AI, SaaS implementation, and CRM
-                                workflow
-                                audits.</p>
-                            <span class="timeline-cta">View Details <i class="fas fa-arrow-right"></i></span>
+                            <p class="timeline-role">Owner &amp; Automotive Technology Consultant</p>
+                            <span class="timeline-summary"><span><strong>Dealer consulting.</strong> Software selection, CRM workflows, and staff training.</span><span><strong>Practical implementation.</strong> Vendor partnerships and AI-assisted process improvements.</span></span>
+                            <span class="timeline-cta">Responsibilities &amp; results <i class="fas fa-arrow-right"></i></span>
                         </div>
-                    </div>
+                    </button>
 
-                    <div class="timeline-item reveal" onclick="openModal('modal-mopar')">
+                    <button type="button" id="career-mopar" data-career-focus="finance leadership" class="timeline-item reveal" onclick="openModal('modal-mopar')" aria-haspopup="dialog" aria-controls="modal-mopar">
                         <div class="timeline-dot"></div>
                         <div class="timeline-card">
                             <div class="timeline-header">
                                 <h3>Mopar Vehicle Protection</h3>
-                                <span class="timeline-date">2020 - 2023</span>
+                                <span class="timeline-date">Mar 2020 – Mar 2023</span>
                             </div>
-                            <p class="timeline-role">F&I Development Manager</p>
-                            <p class="timeline-desc">Achieved 20% sales increase across Michigan territory through
-                                data-driven coaching.</p>
-                            <span class="timeline-cta">View Details <i class="fas fa-arrow-right"></i></span>
+                            <p class="timeline-role">F&amp;I Development Manager, Michigan</p>
+                            <span class="timeline-summary"><span><strong>20% aftermarket sales growth.</strong> Targeted plans for Michigan Stellantis finance departments.</span><span><strong>Dealer development.</strong> Training and performance coaching for finance and sales teams.</span></span>
+                            <span class="timeline-cta">Responsibilities &amp; results <i class="fas fa-arrow-right"></i></span>
                         </div>
-                    </div>
+                    </button>
 
-                    <div class="timeline-item reveal" onclick="openModal('modal-elder')">
+                    <button type="button" id="career-elder" data-career-focus="sales finance leadership" class="timeline-item reveal" onclick="openModal('modal-elder')" aria-haspopup="dialog" aria-controls="modal-elder">
                         <div class="timeline-dot"></div>
                         <div class="timeline-card">
                             <div class="timeline-header">
                                 <h3>Elder Automotive Group</h3>
-                                <span class="timeline-date">2016 - 2020</span>
+                                <span class="timeline-date">Jul 2016 – Mar 2020</span>
                             </div>
-                            <p class="timeline-role">BDC & Marketing Director</p>
-                            <p class="timeline-desc">Managed centralized BDC for 4 locations with 3,000+ monthly leads.
-                            </p>
-                            <span class="timeline-cta">View Details <i class="fas fa-arrow-right"></i></span>
+                            <p class="timeline-role">Business Development / Marketing Director</p>
+                            <span class="timeline-summary"><span><strong>Built a centralized BDC.</strong> 4 locations, 5 brands, and 3,000+ monthly leads.</span><span><strong>Multi-store leadership.</strong> Sales training, marketing, CRM operations, and support at the sales and F&amp;I desks.</span></span>
+                            <span class="timeline-cta">Responsibilities &amp; results <i class="fas fa-arrow-right"></i></span>
                         </div>
-                    </div>
+                    </button>
 
-                    <div class="timeline-item reveal" onclick="openModal('modal-north')">
+                    <button type="button" id="career-north" data-career-focus="sales leadership" class="timeline-item reveal" onclick="openModal('modal-north')" aria-haspopup="dialog" aria-controls="modal-north">
                         <div class="timeline-dot"></div>
                         <div class="timeline-card">
                             <div class="timeline-header">
                                 <h3>North Brothers Ford</h3>
-                                <span class="timeline-date">2015 - 2016</span>
+                                <span class="timeline-date">Feb 2015 – Jun 2016</span>
                             </div>
                             <p class="timeline-role">Used Car Sales Manager</p>
-                            <p class="timeline-desc">Executed strategic plans for used car sales and inventory
-                                acquisition.
-                            </p>
-                            <span class="timeline-cta">View Details <i class="fas fa-arrow-right"></i></span>
+                            <span class="timeline-summary"><span><strong>Sales-floor leadership.</strong> Desking, closing, hiring, training, and performance coaching.</span><span><strong>Inventory management.</strong> Appraisals, acquisitions, and reconditioning, alongside internet lead follow-up.</span></span>
+                            <span class="timeline-cta">Responsibilities &amp; results <i class="fas fa-arrow-right"></i></span>
                         </div>
-                    </div>
+                    </button>
 
-                    <div class="timeline-item reveal" onclick="openModal('modal-serra')">
+                    <button type="button" id="career-serra" data-career-focus="sales finance leadership" class="timeline-item reveal" onclick="openModal('modal-serra')" aria-haspopup="dialog" aria-controls="modal-serra">
                         <div class="timeline-dot"></div>
                         <div class="timeline-card">
                             <div class="timeline-header">
                                 <h3>Serra Honda Grandville</h3>
-                                <span class="timeline-date">2007 - 2014</span>
+                                <span class="timeline-date">Mar 2007 – Dec 2014</span>
                             </div>
-                            <p class="timeline-role">Sales & F&I Manager</p>
-                            <p class="timeline-desc">Rapid promotion. Increased F&I profits by 100% through process
-                                overhaul.</p>
-                            <span class="timeline-cta">View Details <i class="fas fa-arrow-right"></i></span>
+                            <p class="timeline-role">Sales, F&amp;I &amp; Sales Management</p>
+                            <span class="career-progression" aria-label="Career progression at Serra Honda"><span><span class="progression-date">2007–2010</span>Internet sales</span><span><span class="progression-date">2010–2012</span>F&amp;I manager</span><span><span class="progression-date">2012–2014</span>Sales manager</span></span><p class="timeline-desc">Sold <strong>30+ vehicles monthly</strong> in internet sales, then <strong>doubled F&amp;I profits</strong> through process improvements.</p>
+                            <span class="timeline-cta">Responsibilities &amp; results <i class="fas fa-arrow-right"></i></span>
                         </div>
+                    </button>
+                </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Philosophy Section -->
+        <section id="philosophy" class="relative py-24 bg-gradient-to-br from-gray-900 via-blue-900 to-gray-900 text-white overflow-hidden">
+            <div class="pattern-dots"></div>
+            <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+                <div class="approach-layout">
+                    <div class="approach-intro"><div class="section-label"><span class="label-line"></span><span>HOW I WORK</span></div><h2 class="section-title">Stay involved.<br>Follow through.</h2><p>My management experience stays close to the work: helping with a turnover, coaching a product presentation, resolving a lender callback, or getting a vehicle ready for the lot. I bring clear communication and follow-through to each step.</p><blockquote class="quote-card">“I approach every challenge with a ‘how can we solve this better’ mindset.”</blockquote></div>
+                    <div class="approach-values">
+                        <div class="value-card"><i class="fas fa-handshake value-icon" aria-hidden="true"></i><div><h3>Respect the customer’s time</h3><p>Give clear answers, prepare ahead, and keep people informed throughout the process.</p></div></div>
+                        <div class="value-card"><i class="fas fa-users value-icon" aria-hidden="true"></i><div><h3>Be available to the team</h3><p>Help with turnovers, deal questions, and the everyday coaching that builds confidence.</p></div></div>
+                        <div class="value-card"><i class="fas fa-gears value-icon" aria-hidden="true"></i><div><h3>Make the work easier</h3><p>Use data, experience, and practical tools to improve the processes people rely on every day.</p></div></div>
                     </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Practical Work -->
+        <section id="work" class="py-24 bg-white" aria-labelledby="work-title">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="text-center mb-16 reveal"><span class="section-badge">A PRACTICAL EDGE</span><h2 id="work-title" class="section-title">Dealership know-how.<br>Practical tools.</h2><p class="section-subtitle">My experience in sales, F&amp;I, and inventory operations also shapes the tools I build—for customer follow-up, inventory research, and clearer payment conversations.</p></div>
+                <div class="project-grid">
+                    <article class="project-card reveal"><div class="project-card-header"><div class="personal-icon blue"><i class="fas fa-handshake" aria-hidden="true"></i></div><p class="project-category">CUSTOMER EXPERIENCE</p></div><h3>Customer Hub</h3><p>I built a single place for vehicle research, Ford manuals, and ownership resources, supporting useful follow-up beyond the sale.</p><details><summary aria-label="How Customer Hub helps"><span>How it helps</span><i class="fas fa-chevron-down" aria-hidden="true"></i></summary><div><h4>The problem</h4><p>Customers need useful answers before and after delivery, often across scattered websites.</p><h4>What I built</h4><p>A customer hub bringing vehicle research, Ford manuals, educational videos, and contact options together.</p><h4>What it demonstrates</h4><p>Customer education, thoughtful follow-up, and a service mindset beyond the transaction.</p><a class="project-conversation" href="mailto:joegallant@icloud.com?subject=Let%E2%80%99s%20discuss%20Customer%20Hub">Let’s discuss this project <i class="fas fa-arrow-right" aria-hidden="true"></i></a></div></details></article>
+                    <article class="project-card reveal"><div class="project-card-header"><div class="personal-icon purple"><i class="fas fa-car" aria-hidden="true"></i></div><p class="project-category">INVENTORY OPERATIONS</p></div><h3>Inventory Flow</h3><p>I built a workspace that connects inventory research, source information, and cross-store operational records.</p><details><summary aria-label="How Inventory Flow helps"><span>How it helps</span><i class="fas fa-chevron-down" aria-hidden="true"></i></summary><div><h4>The problem</h4><p>Inventory information, holds, and vehicle movement can be difficult to reconcile across stores.</p><h4>What I built</h4><p>A shared inventory workspace that keeps source information, operational records, and vehicle research connected.</p><h4>What it demonstrates</h4><p>Understanding the details behind availability, cross-store coordination, and useful sales information.</p><a class="project-conversation" href="mailto:joegallant@icloud.com?subject=Let%E2%80%99s%20discuss%20Inventory%20Flow">Let’s discuss this project <i class="fas fa-arrow-right" aria-hidden="true"></i></a></div></details></article>
+                    <article class="project-card reveal"><div class="project-card-header"><div class="personal-icon green"><i class="fas fa-calculator" aria-hidden="true"></i></div><p class="project-category">SALES &amp; F&amp;I</p></div><h3>Payment Desk</h3><p>I built a worksheet that makes payment scenarios and itemized estimates easier to explain in a customer conversation.</p><details><summary aria-label="How Payment Desk helps"><span>How it helps</span><i class="fas fa-chevron-down" aria-hidden="true"></i></summary><div><h4>The problem</h4><p>Customers need a clear view of how price, trade, down payment, and financing assumptions affect an estimate.</p><h4>What I built</h4><p>A worksheet for exploring payment scenarios and preparing an itemized customer summary.</p><h4>What it demonstrates</h4><p>Deal-structure knowledge and clear communication. Estimates stay separate from lender approvals and final contracts.</p><a class="project-conversation" href="mailto:joegallant@icloud.com?subject=Let%E2%80%99s%20discuss%20Payment%20Desk">Let’s discuss this project <i class="fas fa-arrow-right" aria-hidden="true"></i></a></div></details></article>
                 </div>
             </div>
         </section>
@@ -630,172 +396,175 @@
             <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
                 <div class="text-center mb-16 reveal">
                     <span class="section-badge">TESTIMONIALS</span>
-                    <h2 class="section-title">Client Success Stories</h2>
-                    <p class="section-subtitle">Real feedback from real customers</p>
+                    <h2 class="section-title">What Customers Say</h2>
+                    <p class="section-subtitle">In their own words: selected customer reviews from earlier roles.</p>
                 </div>
 
                 <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 reveal delay-100">
                     <!-- Review 1: Damion Yurgelaitis -->
                     <div class="review-card">
                         <div class="review-header">
-                            <div class="review-avatar-wrapper">
+                            <div class="review-avatar-wrapper"><span class="review-initials" aria-hidden="true">DY</span>
                                 <img src="https://lh3.googleusercontent.com/a-/ALV-UjXzNPwDipnVkFsVeIuuBWL3dQrycf_7cvmKgqtYaKS-n_cp7RSz=s64-c-rp-mo-br100"
-                                    alt="Damion Yurgelaitis" class="review-avatar" loading="lazy">
+                                    alt="" class="review-avatar" onerror="this.hidden = true" width="64" height="64" loading="lazy">
                                 <div class="review-platform">
                                     <i class="fab fa-google"></i>
                                 </div>
                             </div>
                             <div class="review-meta">
                                 <h3 class="reviewer-name">Damion Yurgelaitis</h3>
-                                <div class="star-rating">
+                                <div class="star-rating" role="img" aria-label="5 out of 5 stars">
                                     <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
                                         class="fas fa-star"></i><i class="fas fa-star"></i>
                                 </div>
                             </div>
                         </div>
-                        <p class="review-text">
-                            "Both Joe Gallant and Jose Cadena provided an outstanding experience... From the start, they
+                        <blockquote class="review-text">
+                            "Both Joe Gallant and Jose Cadena provided an <strong>outstanding experience</strong>... From the start, they
                             welcomed me warmly and answered every question with thoroughness and professionalism. Beyond
                             making me feel like a valued customer, they created a comfortable and friendly atmosphere...
                             Joe
                             and Jose showed patience and went above and beyond."
-                        </p>
+                        </blockquote>
                     </div>
 
                     <!-- Review 2: Brian Shipp -->
                     <div class="review-card">
                         <div class="review-header">
-                            <div class="review-avatar-wrapper">
+                            <div class="review-avatar-wrapper"><span class="review-initials" aria-hidden="true">BS</span>
                                 <img src="https://lh3.googleusercontent.com/a-/ALV-UjWeDin-XSdcm5VtOs2yfjrJDGIsjvHVZZSWaWV0rhzAgKnNHBg=s64-c-rp-mo-br100" loading="lazy"
-                                    alt="Brian Shipp" class="review-avatar">
+                                    alt="" class="review-avatar" onerror="this.hidden = true" width="64" height="64">
                                 <div class="review-platform">
                                     <i class="fab fa-google"></i>
                                 </div>
                             </div>
                             <div class="review-meta">
                                 <h3 class="reviewer-name">Brian Shipp</h3>
-                                <div class="star-rating">
+                                <div class="star-rating" role="img" aria-label="5 out of 5 stars">
                                     <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
                                         class="fas fa-star"></i><i class="fas fa-star"></i>
                                 </div>
                             </div>
                         </div>
-                        <p class="review-text">
+                        <blockquote class="review-text">
                             "Joe Gallant was my car sale man. Amazing customer service went above and beyond. I reached
                             out
                             to him in the a.m, told him the SUV I wanted. Filled out my finance paperwork online. He
                             reached
-                            out and immediately started the process. Very understanding of my time... I was in less than
+                            out and immediately started the process. <strong>Very understanding of my time</strong>... I was in less than
                             an
                             hour filling out paperwork."
-                        </p>
+                        </blockquote>
                     </div>
 
                     <!-- Review 3: Julie Vanderhoff -->
                     <div class="review-card">
                         <div class="review-header">
-                            <div class="review-avatar-wrapper">
+                            <div class="review-avatar-wrapper"><span class="review-initials" aria-hidden="true">JV</span>
                                 <img src="https://lh3.googleusercontent.com/a-/ALV-UjV9qsGb6Ftync8EkbttXreCqcFC-f65_5NwbDVLznSKcVFx2fb-pQ=s64-c-rp-mo-ba2-br100" loading="lazy"
-                                    alt="Julie Vanderhoff" class="review-avatar">
+                                    alt="" class="review-avatar" onerror="this.hidden = true" width="64" height="64">
                                 <div class="review-platform">
                                     <i class="fab fa-google"></i>
                                 </div>
                             </div>
                             <div class="review-meta">
                                 <h3 class="reviewer-name">Julie Vanderhoff</h3>
-                                <div class="star-rating">
+                                <div class="star-rating" role="img" aria-label="5 out of 5 stars">
                                     <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
                                         class="fas fa-star"></i><i class="fas fa-star"></i>
                                 </div>
                             </div>
                         </div>
-                        <p class="review-text">
-                            "This was the easiest car buying experience I've ever had. Joe Gallant made it painless,
+                        <blockquote class="review-text">
+                            "This was the <strong>easiest car buying experience</strong> I've ever had. Joe Gallant made it painless,
                             getting
                             everything ready ahead of time and he was attentive to all of my questions;-) pricing was
                             fair
                             too!"
-                        </p>
+                        </blockquote>
                     </div>
 
+                </div>
+                <details class="more-reviews"><summary><span>Read three more customer reviews</span><i class="fas fa-chevron-down" aria-hidden="true"></i></summary><div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                     <!-- Review 4: Jake Hansen -->
                     <div class="review-card">
                         <div class="review-header">
-                            <div class="review-avatar-wrapper">
+                            <div class="review-avatar-wrapper"><span class="review-initials" aria-hidden="true">JH</span>
                                 <img src="https://lh3.googleusercontent.com/a/ACg8ocIqkDpJUc8mVolouq0ZhcAWKP_az1MYnbEe3Ao0fXrx_Kp6ew=s64-c-rp-mo-br100" loading="lazy"
-                                    alt="Jake Hansen" class="review-avatar">
+                                    alt="" class="review-avatar" onerror="this.hidden = true" width="64" height="64">
                                 <div class="review-platform">
                                     <i class="fab fa-google"></i>
                                 </div>
                             </div>
                             <div class="review-meta">
                                 <h3 class="reviewer-name">Jake Hansen</h3>
-                                <div class="star-rating">
+                                <div class="star-rating" role="img" aria-label="5 out of 5 stars">
                                     <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
                                         class="fas fa-star"></i><i class="fas fa-star"></i>
                                 </div>
                             </div>
                         </div>
-                        <p class="review-text">
+                        <blockquote class="review-text">
                             "Joe Gallant made our car-buying process a breeze. He went out of his way to make every step
-                            convenient and stress free. Would highly recommend."
-                        </p>
+                            <strong>convenient and stress free</strong>. Would highly recommend."
+                        </blockquote>
                     </div>
 
                     <!-- Review 5: Toki Nokia -->
                     <div class="review-card">
                         <div class="review-header">
-                            <div class="review-avatar-wrapper">
+                            <div class="review-avatar-wrapper"><span class="review-initials" aria-hidden="true">TN</span>
                                 <img src="https://lh3.googleusercontent.com/a/ACg8ocKdGM0MpOJGjUzqseuFrgr1gq6r0WbdC-gEn_Dr5B1m1UrQzRu7=s64-c-rp-mo-ba3-br100" loading="lazy"
-                                    alt="Toki Nokia" class="review-avatar">
+                                    alt="" class="review-avatar" onerror="this.hidden = true" width="64" height="64">
                                 <div class="review-platform">
                                     <i class="fab fa-google"></i>
                                 </div>
                             </div>
                             <div class="review-meta">
                                 <h3 class="reviewer-name">Toki Nokia</h3>
-                                <div class="star-rating">
+                                <div class="star-rating" role="img" aria-label="5 out of 5 stars">
                                     <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
                                         class="fas fa-star"></i><i class="fas fa-star"></i>
                                 </div>
                             </div>
                         </div>
-                        <p class="review-text">
+                        <blockquote class="review-text">
                             "Hi guys I'm a little late doing this review because I've been enjoying my new SUV. I dealt
                             with
                             a salesperson by the name of Joe in the used car department The level of service was top
                             tier,
-                            Joe was very communicative he arranged a test..."
-                        </p>
+                            <strong>Joe was very communicative</strong> he arranged a test..."
+                        </blockquote>
                     </div>
 
                     <!-- Review 6: Tina Thompson -->
                     <div class="review-card">
                         <div class="review-header">
-                            <div class="review-avatar-wrapper">
+                            <div class="review-avatar-wrapper"><span class="review-initials" aria-hidden="true">TT</span>
                                 <img src="https://lh3.googleusercontent.com/a-/ALV-UjWlkF5X-XqR6VujNAMBrcmKaKnTZq1vmGkVWrqbAlCj2B1VqRITFA=s64-c-rp-mo-br100" loading="lazy"
-                                    alt="Tina Thompson" class="review-avatar">
+                                    alt="" class="review-avatar" onerror="this.hidden = true" width="64" height="64">
                                 <div class="review-platform">
                                     <i class="fab fa-google"></i>
                                 </div>
                             </div>
                             <div class="review-meta">
                                 <h3 class="reviewer-name">Tina Thompson</h3>
-                                <div class="star-rating">
+                                <div class="star-rating" role="img" aria-label="5 out of 5 stars">
                                     <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
                                         class="fas fa-star"></i><i class="fas fa-star"></i>
                                 </div>
                             </div>
                         </div>
-                        <p class="review-text">
-                            "I recently purchased a vehicle from here. I must say Joe was great, he was upfront and
+                        <blockquote class="review-text">
+                            "I recently purchased a vehicle from here. I must say <strong>Joe was great</strong>, he was upfront and
                             about
                             business, which I liked. I highly recommend purchasing a vehicle from here. I referred 2
                             family
                             members..."
-                        </p>
+                        </blockquote>
                     </div>
-                </div>
+                </div></details>
+
             </div>
         </section>
 
@@ -817,8 +586,8 @@
                         </div>
                         <h3>Family First</h3>
                         <p>Based in <strong>St. Clair Shores</strong> with my girlfriend <strong>Tara</strong> and our
-                            French bulldog, <strong>Zoe</strong>. Proud dad to <strong>Mia</strong> (10) and
-                            <strong>Dominic</strong> (7).
+                            French bulldog, <strong>Zoe</strong>. Proud dad to <strong>Mia</strong> and
+                            <strong>Dominic</strong>.
                         </p>
                     </div>
                     <div class="personal-card">
@@ -847,297 +616,127 @@
             class="py-24 bg-gradient-to-br from-blue-600 via-indigo-600 to-blue-700 text-white relative overflow-hidden">
             <div class="contact-pattern"></div>
             <div class="max-w-4xl mx-auto px-6 text-center relative z-10 reveal">
-                <h2 class="text-5xl md:text-6xl font-black font-serif mb-8">Ready to Modernize Your Operations?</h2>
-                <p class="text-blue-100 text-xl mb-12 font-light">I'm currently open to roles in <strong
-                        class="font-bold">Client Success, District Management, or Strategic Partnerships</strong>.</p>
+                <h2 class="text-5xl md:text-6xl font-black font-serif mb-8">Let’s Talk About Your Dealership</h2>
+                <p class="text-blue-100 text-xl mb-12 font-light">I’m open to <strong class="font-bold">automotive sales, sales management, F&amp;I, and dealership leadership</strong> opportunities. I’d welcome a conversation about your team and where my experience can contribute.</p>
                 <div class="flex flex-col sm:flex-row justify-center items-center gap-6 mb-16">
-                    <div id="calendar-button-contact"></div>
-                    <a href="mailto:joegallant@icloud.com" class="contact-btn secondary">
+                    <a href="tel:+16163501299" class="contact-btn secondary"><i class="fas fa-phone-alt" aria-hidden="true"></i> 616-350-1299</a>
+                    <a href="mailto:joegallant@icloud.com?subject=Automotive%20career%20opportunity" class="contact-btn primary">
                         <i class="fas fa-envelope"></i> Email Me
                     </a>
                     <a href="Joe_Gallant.vcf" download class="contact-btn secondary">
                         <i class="fas fa-address-card"></i> Save Contact
                     </a>
                 </div>
-                <div class="flex justify-center">
-                    <a href="https://www.linkedin.com/in/josephgallant/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Visit Joe Gallant's LinkedIn profile" title="LinkedIn">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
+                <div class="contact-email-row">
+                    <a href="mailto:joegallant@icloud.com">joegallant@icloud.com</a>
+                    <button type="button" id="copy-email" class="copy-email" aria-label="Copy Joe’s email address"><i class="far fa-copy" aria-hidden="true"></i><span>Copy email</span></button>
+                </div>
+                <p id="copy-email-status" class="copy-email-status" role="status" aria-live="polite"></p>
+                <div class="contact-profile-links">
+                    <a href="https://www.linkedin.com/in/josephgallant/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i> Connect on LinkedIn <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    <a href="resume.html"><i class="far fa-file-lines" aria-hidden="true"></i> View résumé</a>
+                    <a href="Joe_Gallant_Resume_2026.pdf" download><i class="fas fa-download" aria-hidden="true"></i> Résumé PDF</a>
+                    <a href="Joe_Gallant_Resume_2026.docx" download><i class="far fa-file-word" aria-hidden="true"></i> Word copy</a>
                 </div>
             </div>
         </section>
 
+    </main>
         <footer class="bg-gray-900 text-gray-400 py-10 text-center text-sm border-t border-gray-800">
-            <p>&copy; 2025 Joe Gallant. St. Clair Shores, MI.</p>
+            <p>&copy; 2026 Joe Gallant. St. Clair Shores, MI.</p>
+            <nav aria-label="Footer navigation" class="footer-links"><a href="#experience">Experience</a><a href="#work">Practical work</a><a href="resume.html">Résumé</a><a href="#contact">Contact</a></nav>
         </footer>
 
-        <button id="backToTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="back-to-top" aria-label="Back to top" title="Back to top">
+        <button id="backToTop" onclick="scrollToTop()" class="back-to-top" aria-label="Back to top" title="Back to top">
             <i class="fas fa-arrow-up"></i>
         </button>
 
-        <div id="modal-overlay" class="modal-overlay" onclick="closeAllModals()"></div>
 
         <!-- Modals -->
-        <div id="modal-mission" class="modal-wrapper">
+        <dialog id="modal-maxey" class="modal-wrapper" aria-labelledby="modal-maxey-title">
             <div class="modal-content">
-                <div class="modal-header">
-                    <div>
-                        <h3>Mission Ford of Dearborn</h3>
-                        <p>Assistant Used Car Selling Manager / F&I Manager</p>
-                    </div>
-                    <button onclick="closeAllModals()" class="modal-close" aria-label="Close modal" title="Close"><i class="fas fa-times"></i></button>
-                </div>
-                <div class="modal-body">
-                    <div class="achievement-card mb-6">
-                        <div class="achievement-icon">
-                            <i class="fas fa-trophy"></i>
-                        </div>
-                        <div class="achievement-content">
-                            <h4>Key Achievement</h4>
-                            <p>Increased F&I profits by 100% through process overhaul and strategic training.</p>
-                        </div>
-                    </div>
-                    <h4>Key Responsibilities</h4>
-                    <ul>
-                        <li>Desk and close deals as Selling Manager; lead turnovers, coach sales team, and oversee
-                            BDC/lead
-                            follow-up to increase close rates, PVR, and CSI scores.</li>
-                        <li>Structure prime and subprime deals aligned to lender programs; deliver compliant menu
-                            presentations to maximize VSC, GAP, and ancillary product penetration.</li>
-                        <li>Manage funding and contracting processes including auditing paperwork, titling
-                            documentation,
-                            resolving callbacks, accelerating days-to-fund metrics.</li>
-                        <li>Source and acquire used vehicle inventory through wholesale auctions; conduct comprehensive
-                            appraisals on trade-ins and wholesale acquisitions.</li>
-                        <li>Direct vehicle reconditioning operations including setting recon plans and budgets,
-                            coordinating
-                            with service vendors; price and re-price inventory strategically.</li>
-                    </ul>
-                </div>
+                <div class="modal-header"><div><h3 id="modal-maxey-title">Bob Maxey Ford of Howell</h3><p>New &amp; Used Vehicle Sales · Apr 2026 – Oct 1, 2026</p></div><button type="button" onclick="closeAllModals()" class="modal-close" aria-label="Close career details"><i class="fas fa-times" aria-hidden="true"></i></button></div>
+                <div class="modal-body"><div class="achievement-card"><div class="achievement-icon"><i class="fas fa-handshake" aria-hidden="true"></i></div><div class="achievement-content"><h4>Customer relationships and follow-through</h4><p>Recent experience on the sales floor, supported by practical customer resources.</p></div></div><h4>Experience and responsibilities</h4><ul><li>Guided new and used vehicle customers through product research and ownership questions, with consistent follow-through before and after delivery.</li><li>Built a customer resource hub with Ford manuals, vehicle information, and educational content to support customer relationships beyond the sale.</li></ul></div>
+                <footer class="modal-actions">
+                    <a href="Joe_Gallant_Resume_2026.pdf" download><i class="fas fa-download" aria-hidden="true"></i> Download résumé</a>
+                    <button type="button" data-copy-role="maxey"><i class="fas fa-link" aria-hidden="true"></i> Copy link to this role</button>
+                    <p class="role-link-status" role="status" aria-live="polite"></p>
+                </footer>
             </div>
-        </div>
+        </dialog>
 
-        <div id="modal-tech" class="modal-wrapper">
+
+        <dialog id="modal-mission" class="modal-wrapper" aria-labelledby="modal-mission-title">
             <div class="modal-content">
-                <div class="modal-header">
-                    <div>
-                        <h3>Tech-Savvy Auto</h3>
-                        <p>Owner</p>
-                    </div>
-                    <button onclick="closeAllModals()" class="modal-close" aria-label="Close modal" title="Close"><i class="fas fa-times"></i></button>
-                </div>
-                <div class="modal-body">
-                    <div class="achievement-card mb-6">
-                        <div class="achievement-icon">
-                            <i class="fas fa-rocket"></i>
-                        </div>
-                        <div class="achievement-content">
-                            <h4>Key Achievement</h4>
-                            <p>Successfully launched AI integration strategies for multiple dealerships, automating
-                                repetitive tasks.</p>
-                        </div>
-                    </div>
-                    <h4>Key Responsibilities</h4>
-                    <ul>
-                        <li><strong>Strategic Consulting:</strong> Lead consulting projects to help car dealerships
-                            integrate technology into their operational processes.</li>
-                        <li><strong>Software Solutions Expertise:</strong> Spearhead selling, reselling, and referring
-                            specialized software services for automotive dealerships.</li>
-                        <li><strong>Training and Development:</strong> Design and deliver comprehensive training
-                            programs on
-                            various dealership software.</li>
-                        <li><strong>AI Integration:</strong> Drive adoption of AI technologies in dealership processes,
-                            overseeing integration and ensuring seamless transition.</li>
-                        <li><strong>Partnership Management:</strong> Cultivate and maintain strong relationships with
-                            software companies.</li>
-                        <li><strong>Revenue Generation:</strong> Develop strategies for various revenue streams
-                            including
-                            software reselling, vendor referrals, consulting fees.</li>
-                    </ul>
-                </div>
+                <div class="modal-header"><div><h3 id="modal-mission-title">Mission Ford of Dearborn</h3><p>Assistant Used Car Selling Manager / F&amp;I Manager · Dec 2024 – Jan 2026</p></div><button type="button" onclick="closeAllModals()" class="modal-close" aria-label="Close career details"><i class="fas fa-times" aria-hidden="true"></i></button></div>
+                <div class="modal-body"><div class="achievement-card"><div class="achievement-icon"><i class="fas fa-car" aria-hidden="true"></i></div><div class="achievement-content"><h4>Sales desk. Finance office. Used vehicles.</h4><p>Hands-on responsibility across the connected steps that turn a deal into a delivered, funded vehicle.</p></div></div><h4>Experience and responsibilities</h4><ul><li><strong>Desked and closed deals</strong>, handled turnovers, coached sales staff, and oversaw BDC and lead follow-up.</li><li><strong>Structured prime and subprime financing</strong> around lender programs; presented service contracts, GAP, and ancillary products through F&amp;I menus.</li><li><strong>Managed contracting and funding</strong>, audited deal and titling paperwork, and resolved lender callbacks.</li><li><strong>Sourced and appraised inventory</strong> through auctions and trade-ins; directed reconditioning, pricing, merchandising, photography, and digital listings.</li></ul></div>
+                <footer class="modal-actions">
+                    <a href="Joe_Gallant_Resume_2026.pdf" download><i class="fas fa-download" aria-hidden="true"></i> Download résumé</a>
+                    <button type="button" data-copy-role="mission"><i class="fas fa-link" aria-hidden="true"></i> Copy link to this role</button>
+                    <p class="role-link-status" role="status" aria-live="polite"></p>
+                </footer>
             </div>
-        </div>
+        </dialog>
 
-        <div id="modal-mopar" class="modal-wrapper">
+        <dialog id="modal-tech" class="modal-wrapper" aria-labelledby="modal-tech-title">
             <div class="modal-content">
-                <div class="modal-header">
-                    <div>
-                        <h3>Mopar Vehicle Protection</h3>
-                        <p>F&I Development Manager, Michigan</p>
-                    </div>
-                    <button onclick="closeAllModals()" class="modal-close" aria-label="Close modal" title="Close"><i class="fas fa-times"></i></button>
-                </div>
-                <div class="modal-body">
-                    <div class="achievement-card mb-6">
-                        <div class="achievement-icon">
-                            <i class="fas fa-chart-line"></i>
-                        </div>
-                        <div class="achievement-content">
-                            <h4>Key Achievement</h4>
-                            <p>Drove a 20% increase in Mopar Aftermarket product sales across Michigan dealerships.</p>
-                        </div>
-                    </div>
-                    <h4>Key Responsibilities</h4>
-                    <ul>
-                        <li>Executed specialized plans for individual Michigan Stellantis dealerships resulting in a 20%
-                            increase in Mopar Aftermarket product sales.</li>
-                        <li><strong>Revenue Optimization:</strong> Advise dealers on utilizing reinsurance and other
-                            revenue-enhancing programs.</li>
-                        <li><strong>Training and Development:</strong> Lead recruitment, training, and development of
-                            Finance Managers, Salespeople, and Sales Managers.</li>
-                        <li><strong>Data-Driven Analysis:</strong> Utilize real-time data to monitor departmental
-                            performances and offer targeted coaching.</li>
-                        <li><strong>Interdepartmental Collaboration:</strong> Work with Service departments,
-                            facilitating
-                            training in service lane sales of aftermarket products.</li>
-                    </ul>
-                </div>
+                <div class="modal-header"><div><h3 id="modal-tech-title">Tech-Savvy Auto</h3><p>Owner &amp; Automotive Technology Consultant · Mar 2023 – Dec 2024</p></div><button type="button" onclick="closeAllModals()" class="modal-close" aria-label="Close career details"><i class="fas fa-times" aria-hidden="true"></i></button></div>
+                <div class="modal-body"><div class="achievement-card"><div class="achievement-icon"><i class="fas fa-gears" aria-hidden="true"></i></div><div class="achievement-content"><h4>Dealership knowledge applied to technology</h4><p>Helped stores evaluate tools, improve processes, and prepare people to use them.</p></div></div><h4>Experience and responsibilities</h4><ul><li>Advised dealerships on software selection, CRM workflows, and practical improvements to daily operations.</li><li>Trained staff and developed vendor partnerships for software implementation and AI-assisted workflows.</li></ul></div>
+                <footer class="modal-actions">
+                    <a href="Joe_Gallant_Resume_2026.pdf" download><i class="fas fa-download" aria-hidden="true"></i> Download résumé</a>
+                    <button type="button" data-copy-role="tech"><i class="fas fa-link" aria-hidden="true"></i> Copy link to this role</button>
+                    <p class="role-link-status" role="status" aria-live="polite"></p>
+                </footer>
             </div>
-        </div>
+        </dialog>
 
-        <div id="modal-elder" class="modal-wrapper">
+        <dialog id="modal-mopar" class="modal-wrapper" aria-labelledby="modal-mopar-title">
             <div class="modal-content">
-                <div class="modal-header">
-                    <div>
-                        <h3>Elder Automotive Group</h3>
-                        <p>Business Development/Marketing Director</p>
-                    </div>
-                    <button onclick="closeAllModals()" class="modal-close" aria-label="Close modal" title="Close"><i class="fas fa-times"></i></button>
-                </div>
-                <div class="modal-body">
-                    <div class="achievement-card mb-6">
-                        <div class="achievement-icon">
-                            <i class="fas fa-users"></i>
-                        </div>
-                        <div class="achievement-content">
-                            <h4>Key Achievement</h4>
-                            <p>Established a Centralized BDC managing 3,000+ monthly leads across 4 locations.</p>
-                        </div>
-                    </div>
-                    <h4>Key Responsibilities</h4>
-                    <ul>
-                        <li><strong>BDC Leadership:</strong> Spearheaded establishment of Centralized Business
-                            Development
-                            Center, serving 4 locations and 5 brands. Managed 3,000+ monthly leads.</li>
-                        <li><strong>Sales Training:</strong> Delivered comprehensive sales and process training to Sales
-                            Management and Sales Teams.</li>
-                        <li><strong>Marketing Management:</strong> Oversaw all marketing initiatives, collaboratively
-                            working with advertisers and marketing companies. Managed social media and dealership
-                            websites.
-                        </li>
-                        <li><strong>Vendor Relationship Management:</strong> Primary contact for software vendors,
-                            managed
-                            CRM and software tools across Fixed and Variable departments.</li>
-                        <li><strong>Campaign Creation:</strong> Initiated targeted call and email campaigns for Sales
-                            and
-                            Service Departments.</li>
-                        <li><strong>Operational Support:</strong> Provided direct assistance at Sales and Finance desks
-                            across all locations.</li>
-                    </ul>
-                </div>
+                <div class="modal-header"><div><h3 id="modal-mopar-title">Mopar Vehicle Protection</h3><p>F&amp;I Development Manager, Michigan · Mar 2020 – Mar 2023</p></div><button type="button" onclick="closeAllModals()" class="modal-close" aria-label="Close career details"><i class="fas fa-times" aria-hidden="true"></i></button></div>
+                <div class="modal-body"><div class="achievement-card"><div class="achievement-icon"><i class="fas fa-chart-line" aria-hidden="true"></i></div><div class="achievement-content"><h4>20% growth in Mopar aftermarket sales</h4><p>Developed targeted plans for Michigan Stellantis dealerships and their finance departments.</p></div></div><h4>Experience and responsibilities</h4><ul><li>Delivered <strong>20% growth in Mopar aftermarket sales</strong> through targeted plans and performance coaching for Michigan Stellantis finance departments.</li><li>Led recruitment, training, and development for finance managers, salespeople, and sales managers; used performance data to guide coaching.</li><li>Advised dealers on reinsurance and revenue programs; trained service teams to sell aftermarket products in the service lane.</li></ul></div>
+                <footer class="modal-actions">
+                    <a href="Joe_Gallant_Resume_2026.pdf" download><i class="fas fa-download" aria-hidden="true"></i> Download résumé</a>
+                    <button type="button" data-copy-role="mopar"><i class="fas fa-link" aria-hidden="true"></i> Copy link to this role</button>
+                    <p class="role-link-status" role="status" aria-live="polite"></p>
+                </footer>
             </div>
-        </div>
+        </dialog>
 
-        <div id="modal-north" class="modal-wrapper">
+        <dialog id="modal-elder" class="modal-wrapper" aria-labelledby="modal-elder-title">
             <div class="modal-content">
-                <div class="modal-header">
-                    <div>
-                        <h3>North Brothers Ford</h3>
-                        <p>Used Car Sales Manager</p>
-                    </div>
-                    <button onclick="closeAllModals()" class="modal-close" aria-label="Close modal" title="Close"><i class="fas fa-times"></i></button>
-                </div>
-                <div class="modal-body">
-                    <div class="achievement-card mb-6">
-                        <div class="achievement-icon">
-                            <i class="fas fa-chart-pie"></i>
-                        </div>
-                        <div class="achievement-content">
-                            <h4>Key Achievement</h4>
-                            <p>Surpassed projected metrics for used car sales through strategic planning and team
-                                leadership.</p>
-                        </div>
-                    </div>
-                    <h4>Key Responsibilities</h4>
-                    <ul>
-                        <li>Led development and implementation of strategic plans for used car sales, surpassing
-                            projected
-                            metrics.</li>
-                        <li><strong>Sales Floor Management:</strong> Led operations of used vehicle sales floor,
-                            focusing on
-                            efficient deal desking and closing.</li>
-                        <li><strong>Team Leadership:</strong> Recruited, trained, and supervised used-vehicle sales
-                            staff.
-                        </li>
-                        <li><strong>Internet Lead Expertise:</strong> Specialized in managing internet leads, employing
-                            strategies to maximize conversion.</li>
-                        <li><strong>Cross-Departmental Support:</strong> Provided support in finance office and used
-                            vehicle
-                            operations.</li>
-                        <li><strong>Marketing Collaboration:</strong> Worked closely with advertisers to develop
-                            targeted
-                            campaigns.</li>
-                        <li><strong>Vehicle Operations:</strong> Managed all aspects of appraisal, acquisition, and
-                            reconditioning of used vehicles.</li>
-                    </ul>
-                </div>
+                <div class="modal-header"><div><h3 id="modal-elder-title">Elder Automotive Group</h3><p>Business Development / Marketing Director · Jul 2016 – Mar 2020</p></div><button type="button" onclick="closeAllModals()" class="modal-close" aria-label="Close career details"><i class="fas fa-times" aria-hidden="true"></i></button></div>
+                <div class="modal-body"><div class="achievement-card"><div class="achievement-icon"><i class="fas fa-users" aria-hidden="true"></i></div><div class="achievement-content"><h4>4 locations. 5 brands. 3,000+ monthly leads.</h4><p>Established and led a centralized BDC serving a multi-store dealership group.</p></div></div><h4>Experience and responsibilities</h4><ul><li><strong>Built and led a centralized BDC</strong> across <strong>4 locations and 5 brands</strong>, managing <strong>3,000+ monthly leads</strong> and customer follow-up.</li><li>Trained sales teams and supported sales and F&amp;I desks with negotiations and deal closings across locations.</li><li>Directed marketing, advertising, social media, and call/email campaigns; managed vendor relationships and CRM/software integration.</li></ul></div>
+                <footer class="modal-actions">
+                    <a href="Joe_Gallant_Resume_2026.pdf" download><i class="fas fa-download" aria-hidden="true"></i> Download résumé</a>
+                    <button type="button" data-copy-role="elder"><i class="fas fa-link" aria-hidden="true"></i> Copy link to this role</button>
+                    <p class="role-link-status" role="status" aria-live="polite"></p>
+                </footer>
             </div>
-        </div>
+        </dialog>
 
-        <div id="modal-serra" class="modal-wrapper">
+        <dialog id="modal-north" class="modal-wrapper" aria-labelledby="modal-north-title">
             <div class="modal-content">
-                <div class="modal-header">
-                    <div>
-                        <h3>Serra Honda Grandville</h3>
-                        <p>Sales Manager / F&I Manager</p>
-                    </div>
-                    <button onclick="closeAllModals()" class="modal-close" aria-label="Close modal" title="Close"><i class="fas fa-times"></i></button>
-                </div>
-                <div class="modal-body">
-                    <div class="achievement-card mb-6">
-                        <div class="achievement-icon">
-                            <i class="fas fa-dollar-sign"></i>
-                        </div>
-                        <div class="achievement-content">
-                            <h4>Key Achievement</h4>
-                            <p>Achieved a 100% increase in F&I profits through comprehensive process overhaul.</p>
-                        </div>
-                    </div>
-                    <h4>Sales Manager (Aug 2012 - Dec 2014)</h4>
-                    <ul class="mb-6">
-                        <li>Implemented forecasting strategy for vehicle sales, achieving consistent growth in monthly
-                            targets.</li>
-                        <li><strong>Sales Floor Management:</strong> Lead new and pre-owned vehicle sales, including
-                            hiring
-                            and training of sales staff.</li>
-                        <li><strong>Training Programs:</strong> Conduct sales training programs focusing on advanced
-                            sales
-                            techniques.</li>
-                        <li><strong>Marketing Oversight:</strong> Develop and implement comprehensive marketing
-                            strategies.
-                        </li>
-                        <li><strong>Inventory Management:</strong> Developed forecasting models that led to 20%
-                            improvement
-                            in used vehicle inventory control.</li>
-                    </ul>
-
-                    <h4>F&I Manager (Sep 2010 - Aug 2012)</h4>
-                    <ul>
-                        <li><strong>Product Sales:</strong> Actively involved in selling aftermarket finance and
-                            insurance
-                            products.</li>
-                        <li>Utilized DMS data analysis to identify revenue opportunities, contributing to 10% increase
-                            in
-                            overall profitability.</li>
-                        <li>Managed financial compliance with state regulations, generating zero compliance-related
-                            penalties.</li>
-                        <li>Led comprehensive overhaul of F&I processes, resulting in notable 100% increase in F&I
-                            profits.
-                        </li>
-                    </ul>
-                </div>
+                <div class="modal-header"><div><h3 id="modal-north-title">North Brothers Ford</h3><p>Used Car Sales Manager · Feb 2015 – Jun 2016</p></div><button type="button" onclick="closeAllModals()" class="modal-close" aria-label="Close career details"><i class="fas fa-times" aria-hidden="true"></i></button></div>
+                <div class="modal-body"><div class="achievement-card"><div class="achievement-icon"><i class="fas fa-car" aria-hidden="true"></i></div><div class="achievement-content"><h4>Hands-on used-vehicle leadership</h4><p>Connected the sales floor, lead follow-up, and inventory operation.</p></div></div><h4>Experience and responsibilities</h4><ul><li><strong>Led used-vehicle sales operations</strong>, including deal desking, closing, hiring, training, and performance coaching.</li><li>Managed vehicle appraisal, acquisition, and reconditioning; coordinated internet lead follow-up and targeted advertising.</li></ul></div>
+                <footer class="modal-actions">
+                    <a href="Joe_Gallant_Resume_2026.pdf" download><i class="fas fa-download" aria-hidden="true"></i> Download résumé</a>
+                    <button type="button" data-copy-role="north"><i class="fas fa-link" aria-hidden="true"></i> Copy link to this role</button>
+                    <p class="role-link-status" role="status" aria-live="polite"></p>
+                </footer>
             </div>
-        </div>
+        </dialog>
+
+        <dialog id="modal-serra" class="modal-wrapper" aria-labelledby="modal-serra-title">
+            <div class="modal-content">
+                <div class="modal-header"><div><h3 id="modal-serra-title">Serra Honda Grandville</h3><p>Sales, F&amp;I &amp; Sales Management · Mar 2007 – Dec 2014</p></div><button type="button" onclick="closeAllModals()" class="modal-close" aria-label="Close career details"><i class="fas fa-times" aria-hidden="true"></i></button></div>
+                <div class="modal-body"><div class="achievement-card"><div class="achievement-icon"><i class="fas fa-chart-line" aria-hidden="true"></i></div><div class="achievement-content"><h4>From 30+ monthly sales to doubling F&amp;I profits</h4><p>Progressed through internet sales, finance, and new and used sales management.</p></div></div><h4>New and Used Sales Manager · Aug 2012 – Dec 2014</h4><ul><li>Led new and used sales operations, hiring, staff training, inventory planning, forecasting, marketing, and advertising.</li></ul><h4>F&amp;I Manager · Sep 2010 – Aug 2012</h4><ul><li><strong>Doubled F&amp;I profits</strong> by redesigning processes while improving customer satisfaction; analyzed DMS data to identify revenue opportunities.</li></ul><h4>New and Used Internet Sales · Mar 2007 – Sep 2010</h4><ul><li>Consistently sold <strong>30+ vehicles monthly</strong> while managing internet sales, the dealership website, CRM follow-up, and vendor relationships.</li></ul></div>
+                <footer class="modal-actions">
+                    <a href="Joe_Gallant_Resume_2026.pdf" download><i class="fas fa-download" aria-hidden="true"></i> Download résumé</a>
+                    <button type="button" data-copy-role="serra"><i class="fas fa-link" aria-hidden="true"></i> Copy link to this role</button>
+                    <p class="role-link-status" role="status" aria-live="polite"></p>
+                </footer>
+            </div>
+        </dialog>
 
         <script src="script.js"></script>
 </body>

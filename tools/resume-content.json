@@ -1,0 +1,145 @@
+{
+  "name": "Joe Gallant",
+  "headline": "Automotive Sales and Dealership Leadership",
+  "location": "St. Clair Shores, Michigan",
+  "phone": "616-350-1299",
+  "email": "joegallant@icloud.com",
+  "linkedin": "linkedin.com/in/josephgallant",
+  "summary": "Automotive sales and dealership leader with **20+ years of experience** spanning internet sales, F&I profit growth, used-car management, multi-store BDC leadership, and regional dealer development. Brings hands-on experience coaching teams, closing deals, managing inventory, and funding transactions.",
+  "highlights": [
+    "Sold **30+ vehicles per month** in internet sales and later **doubled F&I profits** through process improvements at Serra Honda Grandville.",
+    "Established and led a centralized BDC across **4 locations and 5 brands**, managing **3,000+ monthly leads** at Elder Automotive Group.",
+    "Grew **Mopar aftermarket sales by 20%** through dealership-specific plans and team development in Michigan Stellantis finance departments."
+  ],
+  "page1_roles": [
+    {
+      "company": "Bob Maxey Ford of Howell",
+      "dates": "Apr – Oct 2026",
+      "title": "New and Used Vehicle Sales",
+      "bullets": [
+        "Guided new and used vehicle customers through product research and ownership questions, with consistent follow-through before and after delivery.",
+        "Built a customer resource hub with Ford manuals, vehicle information, and educational content to support customer relationships beyond the sale."
+      ]
+    },
+    {
+      "company": "Mission Ford of Dearborn",
+      "dates": "Dec 2024 – Jan 2026",
+      "title": "Assistant Used Car Selling Manager / F&I Manager",
+      "bullets": [
+        "**Desked and closed deals**, handled turnovers, coached sales staff, and oversaw BDC and lead follow-up.",
+        "**Structured prime and subprime financing** around lender programs; presented service contracts, GAP, and ancillary products through F&I menus.",
+        "**Managed contracting and funding**, audited deal and titling paperwork, and resolved lender callbacks.",
+        "**Sourced and appraised inventory** through auctions and trade-ins; directed reconditioning, pricing, merchandising, photography, and digital listings."
+      ]
+    },
+    {
+      "company": "Tech-Savvy Auto",
+      "dates": "Mar 2023 – Dec 2024",
+      "title": "Owner and Automotive Technology Consultant",
+      "bullets": [
+        "Advised dealerships on software selection, CRM workflows, and practical improvements to daily operations.",
+        "Trained staff and developed vendor partnerships for software implementation and AI-assisted workflows."
+      ]
+    }
+  ],
+  "page2_roles": [
+    {
+      "company": "Mopar Vehicle Protection",
+      "dates": "Mar 2020 – Mar 2023",
+      "title": "F&I Development Manager, Michigan",
+      "bullets": [
+        "Delivered **20% growth in Mopar aftermarket sales** through targeted plans and performance coaching for Michigan Stellantis finance departments.",
+        "Led recruitment, training, and development for finance managers, salespeople, and sales managers; used performance data to guide coaching.",
+        "Advised dealers on reinsurance and revenue programs; trained service teams to sell aftermarket products in the service lane."
+      ]
+    },
+    {
+      "company": "Elder Automotive Group",
+      "dates": "Jul 2016 – Mar 2020",
+      "title": "Business Development / Marketing Director",
+      "bullets": [
+        "**Built and led a centralized BDC** across **4 locations and 5 brands**, managing **3,000+ monthly leads** and customer follow-up.",
+        "Trained sales teams and supported sales and F&I desks with negotiations and deal closings across locations.",
+        "Directed marketing, advertising, social media, and call/email campaigns; managed vendor relationships and CRM/software integration."
+      ]
+    },
+    {
+      "company": "North Brothers Ford",
+      "dates": "Feb 2015 – Jun 2016",
+      "title": "Used Car Sales Manager",
+      "bullets": [
+        "**Led used-vehicle sales operations**, including deal desking, closing, hiring, training, and performance coaching.",
+        "Managed vehicle appraisal, acquisition, and reconditioning; coordinated internet lead follow-up and targeted advertising."
+      ]
+    },
+    {
+      "company": "Serra Honda Grandville",
+      "dates": "Mar 2007 – Dec 2014",
+      "positions": [
+        {
+          "title": "New and Used Sales Manager",
+          "dates": "Aug 2012 – Dec 2014",
+          "bullets": [
+            "Led new and used sales operations, hiring, staff training, inventory planning, forecasting, marketing, and advertising."
+          ]
+        },
+        {
+          "title": "F&I Manager",
+          "dates": "Sep 2010 – Aug 2012",
+          "bullets": [
+            "**Doubled F&I profits** by redesigning processes while improving customer satisfaction; analyzed DMS data to identify revenue opportunities."
+          ]
+        },
+        {
+          "title": "New and Used Internet Sales",
+          "dates": "Mar 2007 – Sep 2010",
+          "bullets": [
+            "Consistently sold **30+ vehicles monthly** while managing internet sales, the dealership website, CRM follow-up, and vendor relationships."
+          ]
+        }
+      ]
+    }
+  ],
+  "systems": "CDK Global · Reynolds & Reynolds · DealerSocket · VinSolutions · Elead · Dealertrack · vAuto",
+  "training": [
+    "Resource Automotive — Finance and Insurance Training",
+    "Proactive Dealer Solutions — BDC Management Training"
+  ],
+  "projects": "Built Customer Hub for vehicle research and ownership resources, Inventory Flow for inventory research and cross-store coordination, and Payment Desk for payment scenarios and itemized customer estimates.",
+  "result_cards": [
+    {
+      "value": "30+",
+      "label": "Vehicles sold monthly",
+      "context": "Serra Honda Grandville"
+    },
+    {
+      "value": "2×",
+      "label": "F&I profits",
+      "context": "Process improvements at Serra Honda"
+    },
+    {
+      "value": "4",
+      "label": "Locations · 5 brands",
+      "context": "3,000+ monthly leads at Elder Automotive"
+    },
+    {
+      "value": "+20%",
+      "label": "Aftermarket sales growth",
+      "context": "Mopar · Michigan territory"
+    }
+  ],
+  "expertise_groups": [
+    {
+      "label": "Sales and customers",
+      "skills": "Consultative selling · Deal desking and closing · CRM follow-up"
+    },
+    {
+      "label": "Finance and insurance",
+      "skills": "Prime and subprime · F&I menu selling · Contracting and lender funding"
+    },
+    {
+      "label": "Leadership and operations",
+      "skills": "Coaching · BDC management · Inventory acquisition, appraisal, and reconditioning"
+    }
+  ]
+}
