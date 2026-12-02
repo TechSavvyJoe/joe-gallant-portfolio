@@ -1,0 +1,17 @@
+{
+  "name": "joe-gallant-portfolio",
+  "account_id": "c7d37a87f560c6eac566c62db586288d",
+  "main": "deploy/worker.js",
+  "compatibility_date": "2026-10-30",
+  "workers_dev": true,
+  "routes": [
+    {"pattern": "joegallant.me", "custom_domain": true},
+    {"pattern": "www.joegallant.me", "custom_domain": true}
+  ],
+  "assets": {
+    "directory": ".deploy-public",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "not_found_handling": "404-page"
+  }
+}
